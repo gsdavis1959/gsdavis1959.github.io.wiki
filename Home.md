@@ -1,3 +1,5 @@
+
+
 ### Gregory S Davis
 
 
@@ -12,3 +14,4 @@ Check out the named entity extraction tool [here](http://website-97957.appspot.c
 Try out Google's Gemini Large Language Model (LLM) [here](https://gsd-gemini-2e8b5ea02d39.herokuapp.com/)
 
 Ask Open AI to analyze a graph or image [here](https://dashboard.heroku.com/apps/gsd-graph-analysis)
+
