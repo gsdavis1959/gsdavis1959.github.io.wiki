@@ -1,7 +1,7 @@
 
 
 ### Gregory S Davis
-
+![](https://github.com/gsdavis1959/gsdavis1959.github.io/blob/main/books.png)
 
 Here are a few ideas I've been working on:
 
